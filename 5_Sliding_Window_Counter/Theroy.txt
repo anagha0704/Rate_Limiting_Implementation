@@ -1,0 +1,6 @@
+Algorithm:
+1. Keep track of request count for the current and previous window.
+
+2. Calculate the weighted sum of requests based on the overlap with the sliding window.
+
+3. If the weighted sum is less than the limit, allow the request.
